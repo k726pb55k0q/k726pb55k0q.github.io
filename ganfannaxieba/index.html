@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gan翻那些霸总们总攻2_同人二创专题_霸总群像总攻向作品解析</title>
+<meta name="description" content="gan翻那些霸总们总攻2专题页，汇集霸总群像总攻向同人二创的角色设定、名场面拆解、作者访谈与读者讨论，持续更新相关资讯与作品点评。">
+<meta name="keywords" content="gan翻那些霸总们总攻2,霸总群像,总攻向同人,霸总系列二创">
+<meta property="og:title" content="gan翻那些霸总们总攻2_同人二创专题_霸总群像总攻向作品解析">
+<meta property="og:description" content="gan翻那些霸总们总攻2专题页，汇集霸总群像总攻向同人二创的角色设定、名场面拆解与读者讨论。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f2f4b;
+  --brand-2:#1d5b86;
+  --accent:#e8a33d;
+  --accent-2:#f6d9a0;
+  --ink:#1b2430;
+  --ink-2:#425062;
+  --line:#dde4ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(15,47,75,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.6vw,1.22rem);letter-spacing:.3px;
+  color:var(--brand);display:inline-flex;align-items:center;gap:.5rem;
+  padding:.3rem 0;
+}
+.logo::before{
+  content:"";width:.75em;height:.75em;border-radius:5px;transform:rotate(45deg);
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:var(--card);color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;flex-wrap:wrap;list-style:none;margin:0;padding:0;width:100%}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:#e6eef6;color:var(--brand)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+@media (max-width:860px){
+  .nav{display:none;flex-direction:column;padding:.5rem 0 .8rem;border-top:1px dashed var(--line);margin-top:.3rem}
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .5rem}
+}
+@media (min-width:861px){
+  .nav-toggle{display:none}
+  .nav{width:auto;margin-left:auto}
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f2f4b 0%,#164768 55%,#1d5b86 100%);
+  color:#eaf2f9;padding:clamp(2.4rem,7vw,5.2rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(232,163,61,.78),rgba(232,163,61,.05) 68%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3.4vw,3rem);align-items:center;position:relative;z-index:1}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.badge{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent-2);border:1px solid rgba(246,217,160,.45);border-radius:999px;padding:.2rem .8rem;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.6rem,4.2vw,2.75rem);line-height:1.25;margin:.2rem 0 .8rem;color:#fff;font-weight:800}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#c9dcec;max-width:46em;margin:0 0 1.4rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.22rem .8rem;font-size:.85rem;color:#dbe9f5}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;font:inherit;
+  border-radius:12px;padding:.72rem 1.25rem;font-weight:600;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#22160a;box-shadow:0 8px 20px rgba(232,163,61,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,163,61,.42)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf2f9;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);
+  padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#c9dcec;padding-top:.7rem}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand-2);font-weight:700}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.3;margin:.35rem 0 .7rem;color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);margin:.2rem 0 .5rem;color:var(--ink)}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff}
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,47,75,.14);border-color:#c3d6e6}
+.card .thumb{border-radius:12px;overflow:hidden;margin-bottom:.9rem;aspect-ratio:16/10;background:#dfe8f1}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.tagrow{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.6rem}
+.tag{font-size:.76rem;background:#eaf1f8;color:var(--brand-2);border-radius:999px;padding:.15rem .6rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:.35rem 0 .9rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.3rem .75rem;
+  font:inherit;font-size:.85rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+}
+.mini-btn:hover{background:#eaf1f8;color:var(--brand)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.active.like{background:#c2410c;border-color:#c2410c}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.search{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;
+}
+.search input{border:0;outline:0;font:inherit;width:100%;background:transparent;color:var(--ink)}
+.search input::placeholder{color:#8b98a8}
+.tabs{display:flex;flex-wrap:wrap;gap:.45rem}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .9rem;font:inherit;font-size:.9rem;cursor:pointer;color:var(--ink-2);transition:all .2s}
+.tab:hover{border-color:var(--brand-2);color:var(--brand)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3.6vw,3rem);align-items:center}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.9rem;margin:1.2rem 0}
+.kv div{background:#f7fafd;border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+.kv strong{display:block;color:var(--brand);font-size:1.35rem;line-height:1.2}
+.kv span{font-size:.85rem;color:var(--ink-2)}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid #cfdcea}
+.timeline li{position:relative;padding:0 0 1.4rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px #fdf1dd;
+}
+.timeline .when{font-size:.82rem;font-weight:700;color:var(--brand-2);letter-spacing:.05em}
+.timeline p{margin:.2rem 0 0;color:var(--ink-2);font-size:.95rem}
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;transition:border-color .2s}
+details[open]{border-color:#bcd2e3;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;color:var(--brand);list-style:none;display:flex;gap:.6rem;align-items:flex-start}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"＋";color:var(--accent);font-weight:800;line-height:1.4}
+details[open] summary::before{content:"－"}
+details p{margin:.6rem 0 0;color:var(--ink-2);font-size:.95rem}
+/* quotes */
+.quotes{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.quote{background:#fff;border-left:4px solid var(--accent);border-radius:12px;padding:1rem 1.1rem;box-shadow:var(--shadow)}
+.quote p{margin:0 0 .6rem;color:var(--ink-2);font-size:.95rem}
+.quote span{font-size:.82rem;color:#7b8798}
+/* cta band */
+.band{
+  background:linear-gradient(120deg,#123a58,#1d5b86);color:#e9f2fa;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.band h2{color:#fff;margin:.2rem 0 .4rem}
+.band p{margin:0;color:#c6dbee;max-width:44em}
+/* footer */
+.site-footer{background:#0d2637;color:#a9c0d3;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#c6dbee}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.92rem;display:grid;gap:.35rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* misc floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;border:0;cursor:pointer;border-radius:50%;
+  width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(15,47,75,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:80;
+  background:#12293c;color:#fff;padding:.7rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.note{font-size:.85rem;color:#7b8798}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="gan翻那些霸总们总攻2 首页">gan翻那些霸总们总攻2</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav aria-label="页面导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#intro">专题概览</a></li>
+        <li><a href="#works">作品档案</a></li>
+        <li><a href="#behind">创作解析</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#voices">读者声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">Group · 2026 冬季专题</span>
+      <h1>gan翻那些霸总们总攻2：<em>霸总群像总攻向</em>二创观察档案</h1>
+      <p>这是围绕《gan翻那些霸总们总攻2》展开的长期整理计划：把零散的角色设定、名场面写作、节奏调度与读者反馈汇成一份可查阅的档案。我们关注的不是套路复读，而是群像如何成立、总攻视角如何改写关系张力，以及一个系列怎样在第二部里长出新的叙事骨架。</p>
+      <div class="hero-meta">
+        <span class="chip">群像关系图谱</span>
+        <span class="chip">名场面拆解</span>
+        <span class="chip">作者访谈摘录</span>
+        <span class="chip">持续更新</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">进入作品档案</a>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的城市高楼轮廓，对应霸总群像题材的都市氛围">
+      <figcaption>夜色与高楼：群像故事里最常见的都市舞台，也是关系张力最集中的场景。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="intro" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Overview</span>
+      <h2>为什么《gan翻那些霸总们总攻2》值得单独立项</h2>
+      <p>“霸总”是一个被反复书写的母题，而“群像＋总攻向”把它推向更复杂的结构：多个人格鲜明、权位接近的强势角色同时在场，叙事必须回答谁在主导、谁在退让、谁在表面顺从里保留主动权。第二部之所以特别，是因为它不再依赖新鲜感，而必须靠人物关系和叙事节奏本身站住。</p>
+    </div>
+    <div class="split">
+      <div>
+        <h3>从单一强势角色到关系网络</h3>
+        <p>第一部建立的是“强势者如何被看见”的基本命题，第二部则把镜头拉远，呈现多个霸总角色之间的对照：有人靠掌控信息取胜，有人靠情绪稳定感取胜，有人靠资历与体面维持权威。总攻视角在这里成为一把解剖刀，它让读者清楚地看到每个角色的软肋落在哪里。</p>
+        <p>这也解释了《gan翻那些霸总们总攻2》的阅读门槛：它不是靠单点爆发取胜，而是靠信息密度和人物声线的区分度。读者一旦认得出每个人的说话方式，后面的每一次交锋都会自动带电。</p>
+        <div class="kv">
+          <div><strong>12</strong><span>重点登场角色</span></div>
+          <div><strong>4</strong><span>核心叙事线索</span></div>
+          <div><strong>26</strong><span>已整理名场面</span></div>
+          <div><strong>3.2k</strong><span>读者讨论条目</span></div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="仰视现代写字楼玻璃幕墙，象征霸总群像故事中的权力空间">
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Archive</span>
+      <h2>作品档案：按主题筛选的角色与片段</h2>
+      <p>下面的档案按“关系线”“名场面”“作者手记”三类整理，支持关键词过滤与标签切换。输入角色名、场景名或任意线索词，即可在当前列表中即时筛选，帮助快速定位与《gan翻那些霸总们总攻2》相关的内容。</p>
+    </div>
+
+    <div class="filter-bar">
+      <label class="search" for="kw">
+        <span aria-hidden="true">🔍</span>
+        <input id="kw" type="search" placeholder="搜索角色、场景或作家手记…" autocomplete="off">
+      </label>
+      <div class="tabs" role="group" aria-label="档案标签筛选">
+        <button class="tab active" data-tag="all" type="button">全部</button>
+        <button class="tab" data-tag="关系线" type="button">关系线</button>
+        <button class="tab" data-tag="名场面" type="button">名场面</button>
+        <button class="tab" data-tag="手记" type="button">作者手记</button>
+      </div>
+    </div>
+
+    <div class="grid" id="cardGrid">
+      <article class="card" data-tags="关系线 名场面">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=720&q=70" alt="现代会议室长桌与落地窗，对应霸总群像中的谈判与对峙场景" loading="lazy"></div>
+        <div class="tagrow"><span class="tag">关系线</span><span class="tag">名场面</span></div>
+        <h3>玻璃幕墙谈判：谁先让出半步</h3>
+        <p>这是《gan翻那些霸总们总攻2》中最被反复引用的一场对话。两位角色权限相当、语气克制，真正的交锋发生在停顿的长度里。整理稿逐句标注了双方的语气变化，方便读者回看张力是如何被一点点抬起来的。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" type="button" data-like="128">👍 <span>128</span></button>
+          <button class="mini-btn fav" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="关系线 手记">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=720&q=70" alt="办公桌上的笔记本与手写稿，对应作者创作手记的记录方式" loading="lazy"></div>
+        <div class="tagrow"><span class="tag">关系线</span><span class="tag">手记</span></div>
+        <h3>声线区分：让六个人不像同一个人</h3>
+        <p>作者在访谈中提到，第二部最耗时的不是情节编排，而是给每个角色建立独立的语言指纹：有人爱用短句下结论，有人习惯反问，有人一句完整的话都不给。这份手记把这些习惯整理成了可对照的清单。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" type="button" data-like="96">👍 <span>96</span></button>
+          <button class="mini-btn fav" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="名场面">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=720&q=70" alt="夜间城市道路上的车辆灯光，对应霸总群像中的深夜返程段落" loading="lazy"></div>
+        <div class="tagrow"><span class="tag">名场面</span></div>
+        <h3>深夜返程：一段没说出口的示弱</h3>
+        <p>整场戏只有一辆车、两条对话和一次沉默。反对者觉得它太静，支持者认为这是第二部真正的分水岭——强势者第一次承认自己也怕失控。归档说明附上了三种不同解读，供读者自行取舍。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" type="button" data-like="152">👍 <span>152</span></button>
+          <button class="mini-btn fav" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="手记">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=720&q=70" alt="几名创作者围坐讨论稿件，对应同人二创作者交流现场" loading="lazy"></div>
+        <div class="tagrow"><span class="tag">手记</span></div>
+        <h3>第二部的时间线为什么要打散</h3>
+        <p>线性叙事会让群像显得平铺，打散之后，每个角色都带着一段未被解释的过去进场。整理稿把三条时间线分别标色，读者可以看到同一句台词在不同年份里意味着什么，这也是gan翻那些霸总们总攻2结构上的巧思。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" type="button" data-like="74">👍 <span>74</span></button>
+          <button class="mini-btn fav" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="关系线">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=720&q=70" alt="团队成员围绕桌面资料讨论，对应总攻向群像中的人物关系梳理" loading="lazy"></div>
+        <div class="tagrow"><span class="tag">关系线</span></div>
+        <h3>谁在照顾谁：隐形照护链</h3>
+        <p>表面上看所有人都强势，但细节显示存在一条隐性照护链：有人替别人挡下场合压力，有人提前结束争执，有人在最后一刻改口。这条链子一旦被看见，整部作品的重心就从对抗转向了互相托底。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" type="button" data-like="118">👍 <span>118</span></button>
+          <button class="mini-btn fav" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="名场面 手记">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=720&q=70" alt="城市黄昏下的建筑群剪影，对应作品结局段落的氛围" loading="lazy"></div>
+        <div class="tagrow"><span class="tag">名场面</span><span class="tag">手记</span></div>
+        <h3>结尾的留白：不解释才成立</h3>
+        <p>结局没有交代所有关系的落点，只留下一次不完整的约定。作者解释，如果写透，角色就只剩结论而不是人。这段留白成为读者二创最集中的入口，也让《gan翻那些霸总们总攻2》拥有很长的讨论尾迹。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" type="button" data-like="141">👍 <span>141</span></button>
+          <button class="mini-btn fav" type="button" data-fav>☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyTip" hidden>没有匹配到相关内容，换个关键词试试，例如“谈判”“声线”“返程”。</p>
+  </div>
+</section>
+
+<section id="behind" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Craft</span>
+      <h2>创作解析：总攻向群像的三道功课</h2>
+      <p>把“霸总”写成群像，并不是简单地把人数加倍。以下三点是《gan翻那些霸总们总攻2》在写作层面最值得记录的判断，也解释了它为什么能在同类题材里保持辨识度。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <h3>一、权力要分层，不能只分大小</h3>
+        <p>作品里的强势不是同一种强势：有人掌握资源，有人掌握时机，有人掌握别人的秘密。三种权力互相牵制，才有真正的博弈空间。若所有角色都只是“更有钱”，群像会迅速坍缩成一个角色和一堆背景板。</p>
+      </article>
+      <article class="card">
+        <h3>二、总攻视角需要克制的情绪</h3>
+        <p>视角一旦过度兴奋，角色的重量就会被叙述者的情绪掩盖。第二部把大量笔墨放在观察而非判断上：写动作、写停顿、写环境里被忽略的一件小物。读者因此获得自行推断的余地，反而代入更深。</p>
+      </article>
+      <article class="card">
+        <h3>三、关系推进要靠代价</h3>
+        <p>每一次靠近都伴随一次失去：失去主导、失去体面、失去某个旧习惯。代价让关系具备说服力，也让“总攻”不再只是姿态，而成为角色主动选择的一种位置。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Updates</span>
+      <h2>更新动态：这一专题最近在做什么</h2>
+      <p>档案是活的。以下记录我们近期补充的内容，方便关注《gan翻那些霸总们总攻2》的读者按时间回看。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span class="when">2026 年 12 月</span>
+        <p>完成六位核心角色的声线对照表，新增三处语气标记，修正了此前对某段反问句归属的判断。</p>
+      </li>
+      <li>
+        <span class="when">2026 年 11 月</span>
+        <p>整理读者讨论中的高频争议点，把“结尾留白是否逃避”单列一栏，附录两种相反立场各自的论据。</p>
+      </li>
+      <li>
+        <span class="when">2026 年 10 月</span>
+        <p>邀请三位二创作者补充手记，其中一篇专门讨论如何在不削弱角色的前提下写日常段落。</p>
+      </li>
+      <li>
+        <span class="when">2026 年 9 月</span>
+        <p>上线关键词检索与标签筛选，档案从静态列表变为可过滤结构，检索命中率明显提升。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="voices" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Voices</span>
+      <h2>读者声音：三种彼此不同的读法</h2>
+      <p>同一部作品被读出不同意味，恰恰说明它留了足够的空间。以下摘录经过整理，代表三种常见视角。</p>
+    </div>
+    <div class="quotes">
+      <figure class="quote">
+        <p>“我最喜欢它从不急着给答案。一个眼神、一次换座位，后面要过很久才解释，但回头看每处都有铺垫。”</p>
+        <figcaption><span>— 读者 林阙，追更两年</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <p>“第二部比第一部难写，因为它必须处理读者已经熟悉的角色。它选了最难的路：让每个人都变了一点，但不是变成另一个人。”</p>
+        <figcaption><span>— 读者 沈迟，业余写作者</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <p>“我把群像当成一张关系图来看，谁跟谁同框，谁总在回避视线，谁负责收尾。看完再读一遍，细节密度惊人。”</p>
+        <figcaption><span>— 读者 周亦舟，档案整理参与者</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问答</h2>
+      <p>第一次接触这一专题的读者，通常会先问这几个问题。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>《gan翻那些霸总们总攻2》必须先看第一部吗？</summary>
+        <p>可以直接阅读。第二部在开场用几段对话重新交代了人物关系，但若想体会“角色变化”的层次，建议先读第一部，再回头对照第二部的克制处理。</p>
+      </details>
+      <details>
+        <summary>“总攻向”在這裡具体指什么？</summary>
+        <p>它指的是一种叙事位置：叙述重心放在主动推进关系、掌控节奏的一方。本专题关注的是这种位置如何被写出可信度，而不是简单贴标签。</p>
+      </details>
+      <details>
+        <summary>档案里的手记是作者原话吗？</summary>
+        <p>以摘录与整理为主，保留原意与语气，少量语句为便于阅读做过顺句处理；涉及判断的部分会标明是整理者观点。</p>
+      </details>
+      <details>
+        <summary>我可以参与投稿吗？</summary>
+        <p>可以。专题长期接受角色分析、场景重读与创作经验投稿，点击页面下方的“参与投稿”即可查看入口说明。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join" class="alt">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>把你的读法留在这份档案里</h2>
+        <p>无论是角色观察、段落拆解，还是一句被反复回味的台词，都欢迎提交。我们会挑选内容完整的稿件纳入档案，并注明来源。</p>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="submitBtn" type="button">参与投稿</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button" style="color:#0f2f4b;background:#fff;border-color:#fff">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>gan翻那些霸总们总攻2</h3>
+        <p style="font-size:.92rem">一个围绕霸总群像总攻向二创展开的长期档案计划，记录设定、名场面与读者讨论。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">专题概览</a></li>
+          <li><a href="#works">作品档案</a></li>
+          <li><a href="#behind">创作解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#works">关系线整理</a></li>
+          <li><a href="#works">名场面拆解</a></li>
+          <li><a href="#behind">作者手记</a></li>
+          <li><a href="#timeline">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#voices">读者声音</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 gan翻那些霸总们总攻2 专题档案 · 内容以整理与读者交流为目的</span>
+      <span>最近更新：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"gan翻那些霸总们总攻2",
+  "url":"https://example.com/ganfan-naxie-bazong-zonggong2",
+  "description":"gan翻那些霸总们总攻2专题页，汇集霸总群像总攻向同人二创的角色设定、名场面拆解、作者访谈与读者讨论。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"gan翻那些霸总们总攻2 专题档案"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/ganfan-naxie-bazong-zonggong2?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起 ✕':'菜单 ☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=860){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+    }
+  });
+
+  /* 当前锚点高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){
+    var id=a.getAttribute('href');
+    return id&&id.charAt(0)==='#'?document.querySelector(id):null;
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.removeAttribute('aria-current');
+            if(a.getAttribute('href')==='#'+en.target.id){a.setAttribute('aria-current','true');}
+          });
+        }
+      });
+    },{rootMargin:'-55% 0px -40% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid=document.getElementById('cardGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var tabs=Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var kw=document.getElementById('kw');
+  var empty=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(kw.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.textContent||'').toLowerCase();
+      var okTag=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var okKw=(q==='')||text.indexOf(q)>-1;
+      var show=okTag&&okKw;
+      card.style.display=show?'':'none';
+      if(show){visible++;}
+    });
+    empty.hidden=visible!==0;
+  }
+  kw.addEventListener('input',applyFilter);
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      activeTag=t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var num=parseInt(likeBtn.getAttribute('data-like'),10)||0;
+      var span=likeBtn.querySelector('span');
+      if(!likeBtn.classList.contains('active')){
+        num+=1;
+        likeBtn.classList.add('active');
+        likeBtn.setAttribute('aria-pressed','true');
+      }else{
+        num-=1;
+        likeBtn.classList.remove('active');
+        likeBtn.setAttribute('aria-pressed','false');
+      }
+      likeBtn.setAttribute('data-like',num);
+      if(span){span.textContent=num;}
+      showToast(likeBtn.classList.contains('active')?'已点赞，感谢支持':'已取消点赞');
+      return;
+    }
+    var favBtn=e.target.closest('.fav');
+    if(favBtn){
+      var on=favBtn.classList.toggle('active');
+      favBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已移出收藏夹');
+    }
+  });
+
+  /* 分享 / 复制 / 投稿 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:document.title,url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){showToast('可复制链接后分享给朋友');});
+    }else{
+      showToast('分享提示：可复制本页链接发送给同好');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var text=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    showToast('投稿入口已开启：可发送角色分析或场景重读稿件');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
